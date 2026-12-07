@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 está tarde — survival horror</title>
+<meta name="description" content="6 está tarde: um survival horror 2D point-and-click. Sobreviva das 6 da tarde às 6 da manhã, por seis noites, numa cabana isolada na mata.">
+<meta property="og:title" content="6 está tarde">
+<meta property="og:description" content="Sobreviva até as seis. Um survival horror 2D numa cabana isolada na mata.">
+<meta property="og:image" content="img/intro_5_cabana.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grao" aria-hidden="true"></div>
+
+<header class="topo">
+	<a class="marca" href="#inicio">6 ESTÁ TARDE</a>
+	<nav>
+		<a href="#historia">História</a>
+		<a href="#jogo">Como jogar</a>
+		<a href="#galeria">Galeria</a>
+		<a href="#creditos">Créditos</a>
+	</nav>
+</header>
+
+<main>
+	<section id="inicio" class="capa">
+		<div class="capa-fundo" style="background-image:url('img/intro_5_cabana.jpg')"></div>
+		<div class="capa-conteudo">
+			<p class="relogio"><span id="noite">NOITE 1</span> · <span id="hora">06:00 PM</span></p>
+			<h1>6 ESTÁ<br>TARDE</h1>
+			<img class="cicatriz" src="img/title_scar.png" alt="">
+			<p class="chamada">Sobreviva até as seis.</p>
+			<p class="resumo">Um survival horror 2D point-and-click. Seis noites numa cabana isolada na mata, das 6 da tarde às 6 da manhã. Algo ronda a cabana, e ele aprende com você.</p>
+			<div class="botoes">
+				<a class="botao principal" href="#baixar">Baixar o jogo</a>
+				<a class="botao" href="#historia">Conhecer a história</a>
+			</div>
+		</div>
+	</section>
+
+	<section id="historia" class="historia">
+		<h2>A história</h2>
+		<p class="intro-secao">O mundo acabou devagar. Bobby Grimmes continua de pé.</p>
+
+		<article class="capitulo">
+			<img src="img/intro_1_cortman.jpg" alt="A cidade de Cortman tomada pelos infectados" loading="lazy">
+			<div>
+				<h3>Cortman caiu</h3>
+				<p>Os infectados fundaram uma nova sociedade, e quase não restaram humanos. Bobby Grimmes é imune à praga. Engenheiro elétrico em outra vida, transformou a própria casa numa fortaleza cercada de luz ultravioleta.</p>
+			</div>
+		</article>
+
+		<article class="capitulo invertido">
+			<img src="img/intro_3_estrada.jpg" alt="O carro elétrico de Bobby numa rodovia vazia" loading="lazy">
+			<div>
+				<h3>06:00 AM — a fuga</h3>
+				<p>Convencido de ser o último humano de Cortman e à beira de perder a sanidade, Bobby faz uma última aposta: fugir no seu carro elétrico enquanto eles dormem.</p>
+			</div>
+		</article>
+
+		<article class="capitulo">
+			<img src="img/intro_4_placa.jpg" alt="Uma placa à beira da estrada" loading="lazy">
+			<div>
+				<h3>04:00 PM — a placa</h3>
+				<p>Dias depois, a última bateria entra na reserva e o carro para no meio da estrada. Perdido, Bobby avista uma placa pintada à mão: <em>"O último sobrevivente"</em>. Alguém esteve aqui antes dele.</p>
+			</div>
+		</article>
+
+		<article class="capitulo invertido">
+			<img src="img/intro_5_cabana.jpg" alt="A cabana isolada na mata" loading="lazy">
+			<div>
+				<h3>06:00 PM — a cabana</h3>
+				<p>Seguindo a placa, ele encontra uma cabana na mata, uma picape velha e um diário deixado pelo antigo morador. Quase não há animais por perto. E, desde que chegou, Bobby sente que alguém o observa.</p>
+				<p class="sussurro">Está escurecendo.</p>
+			</div>
+		</article>
+	</section>
+
+	<section id="jogo" class="jogo">
+		<h2>Como jogar</h2>
+		<p class="intro-secao">Clique para andar pela cabana e pelo terreno. Vigie as janelas. Administre o que resta. Não deixe ele te ver.</p>
+		<div class="cartas">
+			<div class="carta">
+				<span class="icone" aria-hidden="true">Zz</span>
+				<h3>Sono</h3>
+				<p>O cansaço sobe a noite inteira. No escuro ele pesa mais. Se os olhos fecharem de vez, acabou.</p>
+			</div>
+			<div class="carta">
+				<span class="icone" aria-hidden="true">✦</span>
+				<h3>Lamparina</h3>
+				<p>Lenha e óleo ficam nos fundos. A luz te mantém acordado, mas uma janela acesa é um chamado.</p>
+			</div>
+			<div class="carta">
+				<span class="icone" aria-hidden="true">⚡</span>
+				<h3>Gerador</h3>
+				<p>Lá fora, ao lado da janela da cozinha. Conecte o cabo, ligue o motor e reze para ele não puxar o fio.</p>
+			</div>
+			<div class="carta uv">
+				<span class="icone" aria-hidden="true">◈</span>
+				<h3>Luz UV</h3>
+				<p>Os painéis de Bobby expulsam qualquer coisa da cabana. Cada segundo ligado gasta uma bateria que não volta.</p>
+			</div>
+			<div class="carta">
+				<span class="icone" aria-hidden="true">▣</span>
+				<h3>Esconderijos</h3>
+				<p>Armário, cama, carro, arbusto. Feche os olhos e escute. Às vezes ele passa. Às vezes não.</p>
+			</div>
+			<div class="carta">
+				<span class="icone" aria-hidden="true">◐</span>
+				<h3>Seis noites</h3>
+				<p>Cada noite é mais longa no corpo e mais curta na paciência dele. A cada amanhecer, uma nova página do diário.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="diario" class="diario">
+		<div class="pagina">
+			<span class="etiqueta">Autor desconhecido</span>
+			<p>“Anoto o que aprendi, para quem vier depois de mim. A luz os queima: o sol mata, e qualquer luz forte os faz recuar. Antes das seis eles voltam para as tocas. Sempre antes das seis. Quem aguenta a noite inteira vê o dia nascer.”</p>
+			<span class="pagina-num">página 1</span>
+		</div>
+		<p class="legenda-diario">Quem escreveu este diário? E onde ele está agora?</p>
+	</section>
+
+	<section id="galeria" class="galeria">
+		<h2>Galeria</h2>
+		<div class="grade">
+			<figure><img src="img/cabana_sala.jpg" alt="A sala da cabana com a lamparina acesa" loading="lazy"><figcaption>A sala, com a lamparina acesa</figcaption></figure>
+			<figure><img src="img/fora_monstro.jpg" alt="Algo observando entre as árvores" loading="lazy"><figcaption>Os fundos. Olhe de novo.</figcaption></figure>
+			<figure><img src="img/gerador_uv.jpg" alt="O gerador e os painéis UV" loading="lazy"><figcaption>O gerador e os painéis UV</figcaption></figure>
+			<figure><img src="img/quarto_uv.jpg" alt="O quarto de cima sob luz ultravioleta" loading="lazy"><figcaption>O quarto de cima, sob luz UV</figcaption></figure>
+			<figure><img src="img/fora_recursos.jpg" alt="Lenha e óleo nos fundos da cabana" loading="lazy"><figcaption>Lenha e óleo, nos fundos</figcaption></figure>
+			<figure><img src="img/intro_2_allan_uv.jpg" alt="Bobby e a luz ultravioleta" loading="lazy"><figcaption>Bobby Grimmes</figcaption></figure>
+		</div>
+	</section>
+
+	<section id="baixar" class="baixar">
+		<h2>Baixar</h2>
+		<p>6 está tarde está em desenvolvimento, feito em Godot 4.</p>
+		<a class="botao principal desativado" aria-disabled="true">Em breve</a>
+	</section>
+
+	<section id="creditos" class="creditos">
+		<h2>Créditos</h2>
+		<p class="papel">Game designer e idealizador</p>
+		<p class="nome">Handryo Laudinei Barbosa Costa</p>
+	</section>
+</main>
+
+<footer class="rodape">
+	<p>6 está tarde · As seis nunca chegam tão cedo quanto deveriam.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
