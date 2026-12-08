@@ -207,3 +207,4 @@ figcaption { padding: 10px 14px; font-size: 15px; color: var(--cinza); }
 	.revelar { opacity: 1; transform: none; transition: none; }
 }
 .instrucao { font-size: 15px; margin-top: 18px; }
+.plataforma { margin-top: 44px; }
